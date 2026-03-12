@@ -1,8 +1,6 @@
 # 🧌 Razvan Tabacariu
 
-**`Network Engineering`**
 
-i'm a 3rd year student studying Network Engineering at HOGENT.
 
 ---
 
