@@ -25,6 +25,6 @@
 
 
 
-![GitHub Streak](https://streak-stats.demolab.com?user=RazvanTabacariu&theme=gruvbox&border_radius=4.5) 
+[![GitHub Streak](https://streak-stats.demolab.com?user=RazvanTabacariu&theme=navy-gear&hide_border=true&date_format=j%20M%5B%20Y%5D)](https://git.io/streak-stats)
 
 
